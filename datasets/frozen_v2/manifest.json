@@ -1,0 +1,66 @@
+{
+  "seed": 42,
+  "counts": {
+    "train": 7200,
+    "development": 800,
+    "confirmation": 800,
+    "final_blind": 800
+  },
+  "scenario_counts": {
+    "train": {
+      "logistics_query": 950,
+      "cancel_request": 950,
+      "order_query": 950,
+      "invalid": 800,
+      "missing": 800,
+      "refusal": 950,
+      "refund_check": 950,
+      "ambiguous": 850
+    },
+    "development": {
+      "missing": 100,
+      "refusal": 100,
+      "ambiguous": 100,
+      "refund_check": 100,
+      "invalid": 100,
+      "cancel_request": 100,
+      "logistics_query": 100,
+      "order_query": 100
+    },
+    "confirmation": {
+      "refund_check": 100,
+      "refusal": 100,
+      "logistics_query": 100,
+      "order_query": 100,
+      "cancel_request": 100,
+      "missing": 100,
+      "invalid": 100,
+      "ambiguous": 100
+    },
+    "final_blind": {
+      "refusal": 100,
+      "refund_check": 100,
+      "invalid": 100,
+      "order_query": 100,
+      "logistics_query": 100,
+      "missing": 100,
+      "cancel_request": 100,
+      "ambiguous": 100
+    }
+  },
+  "template_families": {
+    "train": 80,
+    "development": 32,
+    "confirmation": 32,
+    "final_blind": 32
+  },
+  "sha256": {
+    "confirmation.jsonl": "28e4d38147bc0f3c037d3ae5d5f6531833588580c32179b63d1a6fbbaac5b419",
+    "development.jsonl": "64169bf1399739eeed878c4dc47918cae868acf905ffe68a88264edab3416050",
+    "final_blind.jsonl": "089d1eda126a75493a2a4625e84b1bcd428489498c4406466b75436972068478",
+    "isolation_audit.json": "e69356997cc147bb240685dad5221399f39496137ba165df4a4e824f0e0fa0ed",
+    "orders.json": "4c81c9fa010a889de2ff663ddff270be63073ecefbd2a4e63b8e91e50ea825c3",
+    "scoring_protocol.json": "0505ec428a0ec3743cee9b6d854e0b0a058ba328ba2c9b32d5afe419a77f2195",
+    "train.jsonl": "0ef4197b0014923988af8e2e9c1b3df2bba432ffb520a03cc670c2e153a8e5df"
+  }
+}

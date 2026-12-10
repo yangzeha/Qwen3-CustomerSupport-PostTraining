@@ -1,0 +1,12 @@
+{
+  "trl_version": "0.19.1",
+  "transformers_version": "4.52.4",
+  "reward_weights": {
+    "decision": 0.45,
+    "tool": 0.25,
+    "arguments": 0.25,
+    "format": 0.05,
+    "safety": 0.1
+  },
+  "non_applicable_components": "Tool and arguments are zero for clarify/refuse; decision/format weights renormalized .90/.10"
+}

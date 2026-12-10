@@ -1,0 +1,230 @@
+{
+  "scope": "repository/ZIP paths and local personal filenames only; experiment inputs, metrics and checkpoints identifiers are retained",
+  "changed_files": [
+    {
+      "path": "adapters/lora_dpo_best/selection.json",
+      "original_sha256": "5e31d455a752ab929742dab6f033a2e95d33540f0f41ed03a1cd870d5cc7173e",
+      "repository_sha256": "60f3b3ca2fb87e20e0167ac25c8fd47335ba078149af81fe46776879dddab606"
+    },
+    {
+      "path": "adapters/lora_dpo_sft_aux_best/selection.json",
+      "original_sha256": "c3ea96ccfe52dcaf92e258cd42a868dad4347526a48cd99312fc37645d30663a",
+      "repository_sha256": "3f7180906da2699e21ee0630abca257ce766abbc713c3f2bf963bb35d5728e47"
+    },
+    {
+      "path": "adapters/lora_sft_final/selection.json",
+      "original_sha256": "6bc3a458558b658d796dfab704bf10a5aca46c9f52a45235a9de3bf244c9dcf8",
+      "repository_sha256": "1384552fde8aac6c0953b00644dd279c5a5dd3366496faa16e40847e2974d0c3"
+    },
+    {
+      "path": "commands.sh",
+      "original_sha256": "779ca3138fc77443590943e1c80e3051db8172e88fc9003b2b0be730c07b1181",
+      "repository_sha256": "9a964ea3d7c31050606bdbceb3e7e9c3592efa87d3ab43dd4f021851c7aa7ae6"
+    },
+    {
+      "path": "metrics/grpo_run_summary_20261210.csv",
+      "original_sha256": "96a4f356f0808a38ea5d7639530f6d1eac260d56e5eaa447893d3d4210cd20f8",
+      "repository_sha256": "05a67dcf324508d41d079c35d733296470fa625d13dad8d621f94fdca4f9ef1c"
+    },
+    {
+      "path": "reports/environment.md",
+      "original_sha256": "35d09cd22f0998eebd899df065555cb0bbfdbfe025323ef93f8eba2de25e3fdd",
+      "repository_sha256": "66b5ced32b69b24bc623ec9970b11069d9d9ebd75d9f6759bffae02d820e9dc0"
+    },
+    {
+      "path": "reports/final_model_lock_20261210.json",
+      "original_sha256": "4f9883f31bf1b61e04c1bb67b17e3dba5bede8950d0c4ca899f7496c3fba12b5",
+      "repository_sha256": "213e18b8a1b4f5843dc9993e5114ab88ec1e764c6ab159d60d03ab23719041a7"
+    },
+    {
+      "path": "reports/resume_project_audit_20261210.md",
+      "original_sha256": "d4fe55393bb0afb525aa68fb74d381ef477026861d9cf8da3259efbd4213bde2",
+      "repository_sha256": "427fabc302e8e8541e1e8d5f56ff9fa6c30d5982f1847efc063b6c9083dd83c3"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/adapter/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/adapter/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/step_000/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/step_000/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/summary.json",
+      "original_sha256": "40153d50f21c92328e676362cc680d2a14d7270dcb12904ffca94482fb48ae5e",
+      "repository_sha256": "22dbdffb47b5c2eeee4053c389dbe3924d3891ecc083ca30cd99d66fdab1b314"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/trainer/checkpoint-10/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/trainer/checkpoint-10/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/trainer/checkpoint-20/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/trainer/checkpoint-20/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/trainer/checkpoint-30/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_dpo_lr3e7_t1p2_g8_30/trainer/checkpoint-30/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_dpo_smoke_nested_fix/adapter/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_dpo_smoke_nested_fix/adapter/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_dpo_smoke_nested_fix/step_000/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_dpo_smoke_nested_fix/step_000/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_dpo_smoke_nested_fix/summary.json",
+      "original_sha256": "e787e9b7db600346f74d2c2c90f9df2cf844fd7f2492d30cfd2a9175ffa15a7e",
+      "repository_sha256": "ebfa81e3eecd3784664c79a28398d3c88e31cb06a11fd5c7334d4d59ba4a3b3a"
+    },
+    {
+      "path": "runs/grpo_dpo_smoke_nested_fix/trainer/checkpoint-10/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_dpo_smoke_nested_fix/trainer/checkpoint-10/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_sft_lr3e7_t1p2_g8_20/adapter/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_sft_lr3e7_t1p2_g8_20/adapter/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_sft_lr3e7_t1p2_g8_20/step_000/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_sft_lr3e7_t1p2_g8_20/step_000/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_sft_lr3e7_t1p2_g8_20/summary.json",
+      "original_sha256": "3c78543218a5f2deb6eaf7ee32fa50308d3717de0ea133d18312be6f24c34d19",
+      "repository_sha256": "f678bcac613e42fe2dcc8c2f5452a1538e827a06e39349fed011351b75c0803a"
+    },
+    {
+      "path": "runs/grpo_sft_lr3e7_t1p2_g8_20/trainer/checkpoint-10/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_sft_lr3e7_t1p2_g8_20/trainer/checkpoint-10/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "runs/grpo_sft_lr3e7_t1p2_g8_20/trainer/checkpoint-20/adapter_config.json",
+      "original_sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+      "repository_sha256": "1655f5fa5997d6012f79c177a20862d7170f03b4dbd6b85d528cd1695d14a490"
+    },
+    {
+      "path": "runs/grpo_sft_lr3e7_t1p2_g8_20/trainer/checkpoint-20/README.md",
+      "original_sha256": "ea16994b0abdc6eeb0146eb72a007e5c6e8b07f971fe2b4acb5c7689f549f8cc",
+      "repository_sha256": "dc5c437a099a174a94f02c5a2bfacde08a3f27386a09dc9073c2d3565be26602"
+    },
+    {
+      "path": "source/final_t5/finish.sh",
+      "original_sha256": "cd0f9e1d410a20ba3d48e6f2e749bc1d2247449aef2799f08bd7e2c0bf63d94e",
+      "repository_sha256": "94327c5a6cd9a5d9439603cacfc84b5d65edb57cf2cc5c5615d112285651ac4d"
+    },
+    {
+      "path": "source/v2/commands.sh",
+      "original_sha256": "d9a02f55983c24691ad609746e4a215ee39b1957a82ff347eba3b0dcc1443e84",
+      "repository_sha256": "2a552413dbe8ddd1d41b7c9bc444c645f900f3e5867606de19d6a49e798f1363"
+    },
+    {
+      "path": "source/v2/evaluate.py",
+      "original_sha256": "e14e3f4ad85faadaa5a11934103dc8dbd809da129f3d3ca6478d5b569c88a175",
+      "repository_sha256": "401452ce884bbdfbadbfa24d2dcc560ec1f6ecdefab06700b728fbac26498253"
+    },
+    {
+      "path": "source/v2/README.md",
+      "original_sha256": "0e5a61f5331d71e8d7f05425c533574e35714fe7fb88d06e9af71d66a38ae456",
+      "repository_sha256": "d0fbc42840e50ae1c36ba25caa8aa8955e9483383b67f6a3d3101c9b0f0ad206"
+    },
+    {
+      "path": "source/v2/run_dpo_early_h200.sh",
+      "original_sha256": "90e1f339c05cb0b69417d168ac5d298a333deb6abc1160ea2688c4b4856e6aa4",
+      "repository_sha256": "e2c2d9db654130ef4ab5bba37540ad09b0f0355f0e36de8a09886ac87fcce308"
+    },
+    {
+      "path": "source/v2/run_dpo_h200_20261208.sh",
+      "original_sha256": "b85a5ed08988ff282f6a31fc3457e24a81b983e45069ce5c6fde663d304377d9",
+      "repository_sha256": "48cb7095b12616151f9d5fc3252b6e1fbbc4bea0b9c8274528d8a688e141dbde"
+    },
+    {
+      "path": "source/v2/run_dpo_repair_h200.sh",
+      "original_sha256": "adc88e11a3b70cbeec3bdfdc5cd84baf923ea1f8edb87ecd74319f18648bc916",
+      "repository_sha256": "e59656928ca9f3af5dbdebbb0c2b9e06cf438823fc77fccb871af1f83b2d7e65"
+    },
+    {
+      "path": "source/v2/run_eval_jsonrows_20261208.sh",
+      "original_sha256": "5eb541fb2666d9c49104bbadd2657d9c09bbe38085261b9baa961d3f79c6da84",
+      "repository_sha256": "02034c615d38d0d6422bc93e21b2a9892a9fc7d4414acf9f5f22ef6db21ea886"
+    },
+    {
+      "path": "source/v2/TASK_STATE.md",
+      "original_sha256": "b2a370d3ece0e78668c76a1c2608daf3081731259f8003e235adc8150de70bff",
+      "repository_sha256": "d232f11481e7c2437255d9bfd3f0456d444d36dcc3e7fa9fce9a4ce2855ea435"
+    },
+    {
+      "path": "TASK_STATE.md",
+      "original_sha256": "bf5de4b7f9f9be06e866e5e94dba1c226e22a869eb0dd2c398112d6c71fd089b",
+      "repository_sha256": "74b6f43cd7f142be0be98c9a35153b3a4f3dcafdbf60e304b3e4fec5c1d4c7a3"
+    }
+  ]
+}

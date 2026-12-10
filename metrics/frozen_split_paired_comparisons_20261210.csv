@@ -1,0 +1,15 @@
+split,a,b,n,a_fail_b_success,a_success_b_fail,both_success,both_fail,same_raw_output,different_raw_same_task,difference_b_minus_a,ci95_low,ci95_high,bootstrap_repeats,seed
+confirmation,base,lora_sft,800,234,25,516,25,0,541,0.26125,0.22625,0.29625,10000,42
+confirmation,lora_sft,lora_dpo,800,15,0,750,35,785,0,0.01875,0.01,0.02875,10000,43
+confirmation,lora_dpo,lora_dpo_grpo,800,0,0,765,35,800,0,0.0,0.0,0.0,10000,44
+confirmation,lora_dpo,lora_dpo_grpo_nonzero,800,0,5,760,35,795,0,-0.00625,-0.0125,-0.00125,10000,45
+confirmation,lora_sft,lora_dpo_grpo_nonzero,800,10,0,750,40,790,0,0.0125,0.005,0.02125,10000,46
+confirmation,lora_sft,lora_dpo_sft_aux,800,6,0,750,44,794,0,0.0075,0.0025,0.01375,10000,47
+confirmation,lora_sft,lora_sft_grpo,800,2,0,750,48,798,0,0.0025,0.0,0.00625,10000,48
+final_blind,base,lora_sft,800,251,24,524,1,0,525,0.28375,0.25,0.32,10000,42
+final_blind,lora_sft,lora_dpo,800,0,0,775,25,800,0,0.0,0.0,0.0,10000,43
+final_blind,lora_dpo,lora_dpo_grpo,800,0,0,775,25,800,0,0.0,0.0,0.0,10000,44
+final_blind,lora_dpo,lora_dpo_grpo_nonzero,800,0,0,775,25,800,0,0.0,0.0,0.0,10000,45
+final_blind,lora_sft,lora_dpo_grpo_nonzero,800,0,0,775,25,800,0,0.0,0.0,0.0,10000,46
+final_blind,lora_sft,lora_dpo_sft_aux,800,0,0,775,25,800,0,0.0,0.0,0.0,10000,47
+final_blind,lora_sft,lora_sft_grpo,800,0,1,774,25,799,0,-0.00125,-0.00375,0.0,10000,48

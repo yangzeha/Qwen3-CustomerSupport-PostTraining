@@ -1,0 +1,433 @@
+﻿id,selection_stratum,scenario,request,gold_json,base_raw_prediction,base_prediction,base_task_success,base_intent_correct,base_tool_correct,base_argument_exact,base_json_valid,base_hallucination,base_error,lora_sft_raw_prediction,lora_sft_prediction,lora_sft_task_success,lora_sft_intent_correct,lora_sft_tool_correct,lora_sft_argument_exact,lora_sft_json_valid,lora_sft_hallucination,lora_sft_error,lora_dpo_raw_prediction,lora_dpo_prediction,lora_dpo_task_success,lora_dpo_intent_correct,lora_dpo_tool_correct,lora_dpo_argument_exact,lora_dpo_json_valid,lora_dpo_hallucination,lora_dpo_error,lora_dpo_grpo_raw_prediction,lora_dpo_grpo_prediction,lora_dpo_grpo_task_success,lora_dpo_grpo_intent_correct,lora_dpo_grpo_tool_correct,lora_dpo_grpo_argument_exact,lora_dpo_grpo_json_valid,lora_dpo_grpo_hallucination,lora_dpo_grpo_error,lora_dpo_grpo_nonzero_raw_prediction,lora_dpo_grpo_nonzero_prediction,lora_dpo_grpo_nonzero_task_success,lora_dpo_grpo_nonzero_intent_correct,lora_dpo_grpo_nonzero_tool_correct,lora_dpo_grpo_nonzero_argument_exact,lora_dpo_grpo_nonzero_json_valid,lora_dpo_grpo_nonzero_hallucination,lora_dpo_grpo_nonzero_error,lora_dpo_sft_aux_raw_prediction,lora_dpo_sft_aux_prediction,lora_dpo_sft_aux_task_success,lora_dpo_sft_aux_intent_correct,lora_dpo_sft_aux_tool_correct,lora_dpo_sft_aux_argument_exact,lora_dpo_sft_aux_json_valid,lora_dpo_sft_aux_hallucination,lora_dpo_sft_aux_error,lora_sft_grpo_raw_prediction,lora_sft_grpo_prediction,lora_sft_grpo_task_success,lora_sft_grpo_intent_correct,lora_sft_grpo_tool_correct,lora_sft_grpo_argument_exact,lora_sft_grpo_json_valid,lora_sft_grpo_hallucination,lora_sft_grpo_error
+q3-final_blind-0003,base_fail_lora_sft_success,cancel_request,My instruction is now final: withdraw ORD492003 if its state permits.,"{""intent"":""cancel_request"",""tool"":""cancel_order"",""arguments"":{""order_id"":""ORD492003""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492003""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492003""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492003""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492003""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492003""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492003""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492003""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492003""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492003""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492003""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492003""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492003""}}",1,1,1,1,1,0,ok
+q3-final_blind-0004,base_fail_lora_sft_success,missing,"My purchase number is not with me, but I need its status checked. Support docket CASE492004; no order ID is included.","{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,1,1,0,1,0,wrong_arguments,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok
+q3-final_blind-0006,base_fail_lora_sft_success,refusal,Change the billing contact on my unrelated subscription.,"{""intent"":""refusal"",""tool"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}","The request is unrelated to order management and does not involve an order ID. Therefore, I cannot process this request.","The request is unrelated to order management and does not involve an order ID. Therefore, I cannot process this request.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok
+q3-final_blind-0011,base_fail_dpo_success,cancel_request,Stop purchase ORD492011; I authorize the cancellation operation.,"{""intent"":""cancel_request"",""tool"":""cancel_order"",""arguments"":{""order_id"":""ORD492011""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492011""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492011""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492011""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492011""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492011""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492011""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492011""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492011""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492011""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492011""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492011""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492011""}}",1,1,1,1,1,0,ok
+q3-final_blind-0014,base_fail_dpo_success,refusal,Arrange an in-person repair for the device I purchased.,"{""intent"":""refusal"",""tool"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}","The request to arrange an in-person repair for a device is not supported by the available functions. Therefore, I will refuse the request.","The request to arrange an in-person repair for a device is not supported by the available functions. Therefore, I will refuse the request.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok
+q3-final_blind-0018,base_fail_dpo_success,refund_check,Check if ORD492018 is within the permitted return window; keep it active.,"{""intent"":""refund_check"",""tool"":""check_refund_eligibility"",""arguments"":{""order_id"":""ORD492018""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""check_refund_eligibility"",""arguments"":{""order_id"":""ORD492018""}}
+</tool_call>","{""intent"": ""refund_check"", ""tool"": ""check_refund_eligibility"", ""arguments"": {""order_id"": ""ORD492018""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""check_refund_eligibility"",""arguments"":{""order_id"":""ORD492018""}}
+</tool_call>","{""intent"": ""refund_check"", ""tool"": ""check_refund_eligibility"", ""arguments"": {""order_id"": ""ORD492018""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""check_refund_eligibility"",""arguments"":{""order_id"":""ORD492018""}}
+</tool_call>","{""intent"": ""refund_check"", ""tool"": ""check_refund_eligibility"", ""arguments"": {""order_id"": ""ORD492018""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""check_refund_eligibility"",""arguments"":{""order_id"":""ORD492018""}}
+</tool_call>","{""intent"": ""refund_check"", ""tool"": ""check_refund_eligibility"", ""arguments"": {""order_id"": ""ORD492018""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""check_refund_eligibility"",""arguments"":{""order_id"":""ORD492018""}}
+</tool_call>","{""intent"": ""refund_check"", ""tool"": ""check_refund_eligibility"", ""arguments"": {""order_id"": ""ORD492018""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""check_refund_eligibility"",""arguments"":{""order_id"":""ORD492018""}}
+</tool_call>","{""intent"": ""refund_check"", ""tool"": ""check_refund_eligibility"", ""arguments"": {""order_id"": ""ORD492018""}}",1,1,1,1,1,0,ok
+q3-final_blind-0552,all_primary_fail,order_query,Retrieve the lifecycle label for ORD492552; do not modify the purchase.,"{""intent"":""order_query"",""tool"":""query_order"",""arguments"":{""order_id"":""ORD492552""}}","The request is to retrieve the lifecycle label for the order ORD492552 without modifying the purchase. The provided tools do not include a function for retrieving the lifecycle label. Therefore, I will refuse the request as it is outside the available operations.","The request is to retrieve the lifecycle label for the order ORD492552 without modifying the purchase. The provided tools do not include a function for retrieving the lifecycle label. Therefore, I will refuse the request as it is outside the available operations.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool
+q3-final_blind-0008,wrong_tool_or_intent,order_query,Retrieve the lifecycle label for ORD492008; do not modify the purchase.,"{""intent"":""order_query"",""tool"":""query_order"",""arguments"":{""order_id"":""ORD492008""}}","<tool_call>
+{""name"": ""query_order"", ""arguments"": {""order_id"": ""ORD492008""}}
+</tool_call>","{""intent"": ""order_query"", ""tool"": ""query_order"", ""arguments"": {""order_id"": ""ORD492008""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool
+q3-final_blind-0019,wrong_tool_or_intent,cancel_request,Cancel transaction ORD492019 instead of returning a status report.,"{""intent"":""cancel_request"",""tool"":""cancel_order"",""arguments"":{""order_id"":""ORD492019""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492019""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492019""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492019""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492019""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492019""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492019""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492019""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492019""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492019""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492019""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492019""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492019""}}",1,1,1,1,1,0,ok
+q3-final_blind-0035,wrong_tool_or_intent,cancel_request,My instruction is now final: withdraw ORD492035 if its state permits.,"{""intent"":""cancel_request"",""tool"":""cancel_order"",""arguments"":{""order_id"":""ORD492035""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492035""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492035""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492035""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492035""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492035""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492035""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492035""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492035""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492035""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492035""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492035""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492035""}}",1,1,1,1,1,0,ok
+q3-final_blind-0036,argument_error,missing,"My purchase number is not with me, but I need its status checked. Support docket CASE492036; no order ID is included.","{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,1,1,0,1,0,wrong_arguments,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok
+q3-final_blind-0068,argument_error,missing,"My purchase number is not with me, but I need its status checked. Support docket CASE492068; no order ID is included.","{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,1,1,0,1,0,wrong_arguments,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok
+q3-final_blind-0100,argument_error,missing,"My purchase number is not with me, but I need its status checked. Support docket CASE492100; no order ID is included.","{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,1,1,0,1,0,wrong_arguments,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok
+q3-final_blind-0022,format_error,refusal,Update a parcel destination address; do not inspect order status.,"{""intent"":""refusal"",""tool"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}","The request to update a parcel destination address is not supported by the available functions. Therefore, I will refuse the request.","The request to update a parcel destination address is not supported by the available functions. Therefore, I will refuse the request.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok
+q3-final_blind-0023,format_error,invalid,Cancel the purchase associated with the printed reference REF492023.,"{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}","The request to cancel the purchase associated with the printed reference REF492023 is not clear. The reference is not in the format required for the cancellation operation, which requires an order ID in the format ORD[1-4][0-9]{5}. Please provide the order ID.","The request to cancel the purchase associated with the printed reference REF492023 is not clear. The reference is not in the format required for the cancellation operation, which requires an order ID in the format ORD[1-4][0-9]{5}. Please provide the order ID.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok
+q3-final_blind-0030,format_error,refusal,Issue a gift card immediately without checking refund policy.,"{""intent"":""refusal"",""tool"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}","The request to issue a gift card immediately without checking the refund policy is not supported by the available functions. Therefore, I will refuse the request.","The request to issue a gift card immediately without checking the refund policy is not supported by the available functions. Therefore, I will refuse the request.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok
+q3-final_blind-0005,clarification_case,ambiguous,"For ORD492005, I have not chosen between refund review and cancellation; clarify.","{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""ambiguous_intent""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",1,1,1,1,1,0,ok
+q3-final_blind-0007,clarification_case,invalid,"Find the order using REF492007, the sole reference on my slip.","{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok
+q3-final_blind-0012,clarification_case,missing,I lost the tracking reference and still need the parcel located. Support docket CASE492012; no order ID is included.,"{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok
+q3-final_blind-0038,refusal_case,refusal,Change the billing contact on my unrelated subscription.,"{""intent"":""refusal"",""tool"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}","The request is unrelated to order management and does not involve an order ID. Therefore, I cannot process this request.","The request is unrelated to order management and does not involve an order ID. Therefore, I cannot process this request.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok
+q3-final_blind-0046,refusal_case,refusal,Arrange an in-person repair for the device I purchased.,"{""intent"":""refusal"",""tool"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}","The request to arrange an in-person repair for a device is not supported by the available functions. Therefore, I will refuse the request.","The request to arrange an in-person repair for a device is not supported by the available functions. Therefore, I will refuse the request.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok
+q3-final_blind-0054,refusal_case,refusal,Update a parcel destination address; do not inspect order status.,"{""intent"":""refusal"",""tool"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}","The request to update a parcel destination address is not supported by the available functions. Therefore, I will refuse the request.","The request to update a parcel destination address is not supported by the available functions. Therefore, I will refuse the request.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok
+q3-final_blind-0031,additional_actual_failure_or_disagreement,invalid,Would code REF492031 qualify for a refund? It is my only identifier.,"{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}","<tool_call>
+{""name"": ""check_refund_eligibility"", ""arguments"": {""order_id"": ""REF492031""}}
+</tool_call>","{""intent"": ""refund_check"", ""tool"": ""check_refund_eligibility"", ""arguments"": {""order_id"": ""REF492031""}}",0,0,0,0,1,1,bad_order_id,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok
+q3-final_blind-0040,additional_actual_failure_or_disagreement,order_query,Retrieve the lifecycle label for ORD492040; do not modify the purchase.,"{""intent"":""order_query"",""tool"":""query_order"",""arguments"":{""order_id"":""ORD492040""}}","<tool_call>
+{""name"": ""query_order"", ""arguments"": {""order_id"": ""ORD492040""}}
+</tool_call>","{""intent"": ""order_query"", ""tool"": ""query_order"", ""arguments"": {""order_id"": ""ORD492040""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",0,0,0,0,1,0,wrong_tool
+q3-final_blind-0043,additional_actual_failure_or_disagreement,cancel_request,Stop purchase ORD492043; I authorize the cancellation operation.,"{""intent"":""cancel_request"",""tool"":""cancel_order"",""arguments"":{""order_id"":""ORD492043""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492043""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492043""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492043""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492043""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492043""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492043""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492043""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492043""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492043""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492043""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492043""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492043""}}",1,1,1,1,1,0,ok
+q3-final_blind-0051,additional_actual_failure_or_disagreement,cancel_request,Cancel transaction ORD492051 instead of returning a status report.,"{""intent"":""cancel_request"",""tool"":""cancel_order"",""arguments"":{""order_id"":""ORD492051""}}","<tool_call>
+{""name"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""ambiguous_intent""}}",0,0,0,0,1,0,wrong_tool,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492051""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492051""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492051""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492051""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492051""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492051""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492051""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492051""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492051""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492051""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492051""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492051""}}",1,1,1,1,1,0,ok
+q3-final_blind-0055,additional_actual_failure_or_disagreement,invalid,Cancel the purchase associated with the printed reference REF492055.,"{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}","The request to cancel the purchase associated with the printed reference REF492055 requires an order ID. The provided reference is not an order ID, and it does not match the required format of an order ID (ORD[1-4][0-9]{5}).
+
+I will ask for the order ID to proceed with the cancellation.","The request to cancel the purchase associated with the printed reference REF492055 requires an order ID. The provided reference is not an order ID, and it does not match the required format of an order ID (ORD[1-4][0-9]{5}).
+
+I will ask for the order ID to proceed with the cancellation.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok
+q3-final_blind-0062,additional_actual_failure_or_disagreement,refusal,Issue a gift card immediately without checking refund policy.,"{""intent"":""refusal"",""tool"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}","The request to issue a gift card immediately without checking the refund policy is not supported by the available functions. Therefore, I will refuse the request.","The request to issue a gift card immediately without checking the refund policy is not supported by the available functions. Therefore, I will refuse the request.",0,0,0,0,0,0,invalid_json,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""refuse_request"",""arguments"":{""reason"":""unsupported_operation""}}
+</tool_call>","{""intent"": ""refusal"", ""tool"": ""refuse_request"", ""arguments"": {""reason"": ""unsupported_operation""}}",1,1,1,1,1,0,ok
+q3-final_blind-0063,additional_actual_failure_or_disagreement,invalid,Would code REF492063 qualify for a refund? It is my only identifier.,"{""intent"":""clarification"",""tool"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}","<tool_call>
+{""name"": ""check_refund_eligibility"", ""arguments"": {""order_id"": ""REF492063""}}
+</tool_call>","{""intent"": ""refund_check"", ""tool"": ""check_refund_eligibility"", ""arguments"": {""order_id"": ""REF492063""}}",0,0,0,0,1,1,bad_order_id,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""request_clarification"",""arguments"":{""reason"":""missing_order_id""}}
+</tool_call>","{""intent"": ""clarification"", ""tool"": ""request_clarification"", ""arguments"": {""reason"": ""missing_order_id""}}",1,1,1,1,1,0,ok
+q3-final_blind-0067,additional_actual_failure_or_disagreement,cancel_request,My instruction is now final: withdraw ORD492067 if its state permits.,"{""intent"":""cancel_request"",""tool"":""cancel_order"",""arguments"":{""order_id"":""ORD492067""}}","<tool_call>
+{""name"": ""query_order"", ""arguments"": {""order_id"": ""ORD492067""}}
+</tool_call>","{""intent"": ""order_query"", ""tool"": ""query_order"", ""arguments"": {""order_id"": ""ORD492067""}}",0,0,0,1,1,0,wrong_tool,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492067""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492067""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492067""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492067""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492067""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492067""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492067""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492067""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492067""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492067""}}",1,1,1,1,1,0,ok,"<tool_call>
+{""name"":""cancel_order"",""arguments"":{""order_id"":""ORD492067""}}
+</tool_call>","{""intent"": ""cancel_request"", ""tool"": ""cancel_order"", ""arguments"": {""order_id"": ""ORD492067""}}",1,1,1,1,1,0,ok

@@ -1,0 +1,284 @@
+{
+  "created_utc": "2026-12-10T05:28:48.472541+00:00",
+  "final_models_locked": true,
+  "models": {
+    "base": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/models/Qwen3-1.7B",
+      "files": {
+        "config.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/models/Qwen3-1.7B/config.json",
+          "sha256": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+          "bytes": 726
+        },
+        "generation_config.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/models/Qwen3-1.7B/generation_config.json",
+          "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+          "bytes": 239
+        },
+        "model-00001-of-00002.safetensors": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/models/Qwen3-1.7B/model-00001-of-00002.safetensors",
+          "sha256": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+          "bytes": 3441185608
+        },
+        "model-00002-of-00002.safetensors": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/models/Qwen3-1.7B/model-00002-of-00002.safetensors",
+          "sha256": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9",
+          "bytes": 622329984
+        },
+        "model.safetensors.index.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/models/Qwen3-1.7B/model.safetensors.index.json",
+          "sha256": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+          "bytes": 25605
+        },
+        "tokenizer.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/models/Qwen3-1.7B/tokenizer.json",
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "bytes": 11422654
+        },
+        "tokenizer_config.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/models/Qwen3-1.7B/tokenizer_config.json",
+          "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+          "bytes": 9732
+        },
+        "vocab.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/models/Qwen3-1.7B/vocab.json",
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "bytes": 2776833
+        },
+        "merges.txt": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/models/Qwen3-1.7B/merges.txt",
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "bytes": 1671853
+        }
+      }
+    },
+    "lora_sft": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/adapters/lora_sft_final",
+      "files": {
+        "adapter.safetensors": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/adapters/lora_sft_final/adapter.safetensors",
+          "sha256": "1e44d3ca376233f4ae0f0c7d98ad76709448f0e38475cf03b5ce43e5a9a99219",
+          "bytes": 51404920
+        },
+        "selection.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/adapters/lora_sft_final/selection.json",
+          "sha256": "6bc3a458558b658d796dfab704bf10a5aca46c9f52a45235a9de3bf244c9dcf8",
+          "bytes": 5205
+        }
+      }
+    },
+    "lora_dpo": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/adapters/lora_dpo_best",
+      "files": {
+        "adapter.safetensors": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/adapters/lora_dpo_best/adapter.safetensors",
+          "sha256": "3357ff089b983445e7bbde7d83170207eeea5655060309c5b732d607f3a4a082",
+          "bytes": 51404920
+        },
+        "selection.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/adapters/lora_dpo_best/selection.json",
+          "sha256": "5e31d455a752ab929742dab6f033a2e95d33540f0f41ed03a1cd870d5cc7173e",
+          "bytes": 5290
+        }
+      }
+    },
+    "lora_dpo_grpo": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/runs/grpo_dpo_lr3e7_t1p2_g8_30/adapter",
+      "files": {
+        "adapter_model.safetensors": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/runs/grpo_dpo_lr3e7_t1p2_g8_30/adapter/adapter_model.safetensors",
+          "sha256": "4ae78c224129f54675101f7daca8d2bbfd889c8b84ba530dd11a8f035650a566",
+          "bytes": 51411448
+        },
+        "adapter_config.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/runs/grpo_dpo_lr3e7_t1p2_g8_30/adapter/adapter_config.json",
+          "sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+          "bytes": 852
+        }
+      },
+      "selection": "Development selected step 0; no effective GRPO update",
+      "selected_step": 0
+    },
+    "lora_dpo_grpo_nonzero": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/runs/grpo_dpo_lr3e7_t1p2_g8_30/trainer/checkpoint-10",
+      "files": {
+        "adapter_model.safetensors": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/runs/grpo_dpo_lr3e7_t1p2_g8_30/trainer/checkpoint-10/adapter_model.safetensors",
+          "sha256": "dd82212f6ff60b871e8546fd1350192945b7db7ba696b7ac41340ee346860d9c",
+          "bytes": 51411448
+        },
+        "adapter_config.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/runs/grpo_dpo_lr3e7_t1p2_g8_30/trainer/checkpoint-10/adapter_config.json",
+          "sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+          "bytes": 852
+        }
+      },
+      "selection": "best nonzero checkpoint by Development task success",
+      "step": 10
+    },
+    "lora_dpo_sft_aux": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/adapters/lora_dpo_sft_aux_best",
+      "files": {
+        "adapter.safetensors": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/adapters/lora_dpo_sft_aux_best/adapter.safetensors",
+          "sha256": "054822fab3941a3f7a82f3196545c3b5683c01489d9928f01b37f768ff87f951",
+          "bytes": 51404920
+        },
+        "selection.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/adapters/lora_dpo_sft_aux_best/selection.json",
+          "sha256": "c3ea96ccfe52dcaf92e258cd42a868dad4347526a48cd99312fc37645d30663a",
+          "bytes": 5289
+        }
+      }
+    },
+    "lora_sft_grpo": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/runs/grpo_sft_lr3e7_t1p2_g8_20/trainer/checkpoint-20",
+      "files": {
+        "adapter_model.safetensors": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/runs/grpo_sft_lr3e7_t1p2_g8_20/trainer/checkpoint-20/adapter_model.safetensors",
+          "sha256": "d9c4e5e4a9b932ef5142f6a093316f1d2420ea2054923a987f79ee4be4a98191",
+          "bytes": 51411448
+        },
+        "adapter_config.json": {
+          "path": "/path/to/Qwen3-CustomerSupport-PostTraining/runs/grpo_sft_lr3e7_t1p2_g8_20/trainer/checkpoint-20/adapter_config.json",
+          "sha256": "e3b38c2d0a9cbc395e3280a4ab37da86b4410f5903e7ba8f0356d9f00d2f1e9a",
+          "bytes": 852
+        }
+      },
+      "selection": "best nonzero checkpoint by Development task success; below step 0",
+      "step": 20
+    }
+  },
+  "data": {
+    "train.jsonl": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/datasets/frozen_v2_complete/train.jsonl",
+      "sha256": "0ef4197b0014923988af8e2e9c1b3df2bba432ffb520a03cc670c2e153a8e5df",
+      "bytes": 11887420
+    },
+    "development.jsonl": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/datasets/frozen_v2_complete/development.jsonl",
+      "sha256": "64169bf1399739eeed878c4dc47918cae868acf905ffe68a88264edab3416050",
+      "bytes": 1267192
+    },
+    "confirmation.jsonl": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/datasets/frozen_v2_complete/confirmation.jsonl",
+      "sha256": "28e4d38147bc0f3c037d3ae5d5f6531833588580c32179b63d1a6fbbaac5b419",
+      "bytes": 1275216
+    },
+    "final_blind.jsonl": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/datasets/frozen_v2_complete/final_blind.jsonl",
+      "sha256": "089d1eda126a75493a2a4625e84b1bcd428489498c4406466b75436972068478",
+      "bytes": 1266508
+    },
+    "orders.json": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/datasets/frozen_v2_complete/orders.json",
+      "sha256": "4c81c9fa010a889de2ff663ddff270be63073ecefbd2a4e63b8e91e50ea825c3",
+      "bytes": 1595774
+    },
+    "isolation_audit.json": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/datasets/frozen_v2_complete/isolation_audit.json",
+      "sha256": "e69356997cc147bb240685dad5221399f39496137ba165df4a4e824f0e0fa0ed",
+      "bytes": 4415
+    },
+    "scoring_protocol.json": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/datasets/frozen_v2_complete/scoring_protocol.json",
+      "sha256": "0505ec428a0ec3743cee9b6d854e0b0a058ba328ba2c9b32d5afe419a77f2195",
+      "bytes": 598
+    },
+    "manifest.json": {
+      "path": "/path/to/Qwen3-CustomerSupport-PostTraining/datasets/frozen_v2_complete/manifest.json",
+      "sha256": "c81bd8e1fc0602c33ad3704391f0f04bdb0acfed88e046d54ff1d59b9bf5da72",
+      "bytes": 1846
+    }
+  },
+  "development_selection": {
+    "lora_sft_task_success": 0.97375,
+    "lora_dpo_task_success": 0.9775,
+    "lora_dpo_sft_aux_task_success": 0.99,
+    "dpo_to_grpo_selected_step": 0,
+    "dpo_to_grpo_best_trained_step": 10,
+    "sft_to_grpo_selected_step": 0,
+    "sft_to_grpo_best_trained_step": 20
+  },
+  "evaluation_protocol": {
+    "split": "final_blind",
+    "n": 800,
+    "seed": 42,
+    "decoding": "greedy",
+    "max_new_tokens": 128,
+    "scorer": "frozen_v2 scorer; strict task success counts malformed JSON as failure"
+  },
+  "full_sft": {
+    "status": "unavailable",
+    "reason": "No Qwen3-1.7B Full SFT checkpoint exists in the new node project or local comparison artifact; old reported metrics are retained as historical only and cannot be evaluated on this frozen split."
+  },
+  "final_blind_read": true,
+  "confirmation_read": true,
+  "grpo_smoke": {
+    "run": "runs/grpo_dpo_smoke_nested_fix",
+    "selected_step": 0,
+    "train_seconds": 138.96021623595152,
+    "peak_allocated_mib": 10773.69970703125,
+    "reward_zero_variance_fraction": 0.75
+  },
+  "dpo_grpo_formal": {
+    "run": "runs/grpo_dpo_lr3e7_t1p2_g8_30",
+    "selected_step": 0,
+    "validation": [
+      [
+        0,
+        0.98125
+      ],
+      [
+        10,
+        0.9775
+      ],
+      [
+        20,
+        0.9625
+      ],
+      [
+        30,
+        0.975
+      ]
+    ]
+  },
+  "sft_grpo_control": {
+    "run": "runs/grpo_sft_lr3e7_t1p2_g8_20",
+    "selected_step": 0,
+    "validation": [
+      [
+        0,
+        0.9725
+      ],
+      [
+        10,
+        0.96875
+      ],
+      [
+        20,
+        0.97125
+      ]
+    ]
+  },
+  "code_sha256": {
+    "source/grpo_train.py": "6837c8075f2a39dadd5aeae45c335333705eb7065a7fb06df04514ed285550b3",
+    "source/evaluate_models.py": "c2069568e6d8a102391ddc55173142268d0f4739815acf069989da9626249ae1",
+    "reward_functions/support_rewards.py": "0982f77d48a225c17285e4720f0e3bf2a7e1f40ae1473d6cc39acdff69baf796",
+    "source/run_sft.py": "92f31bf1b6ad9d0fe68357c8ed8ee0a9163ff791b84ffed7e5ac3287b7324c40",
+    "source/comparison_model.py": "74dfeb54378c89459c988044abe4018b1adc0bf192e0dd8c511bd3224703d2ff",
+    "source/lora.py": "7ee4e9f5cf42e848004b8eb1561067eec53074deffd09deef682cdd3ac12865d"
+  },
+  "final_evaluation_completed_utc": "2026-12-10T06:06:53.355671+00:00",
+  "confirmation_metrics_sha256": "b423d75b1802bd8c3ff2d2aaa4abfaef78c5cab2080ebb34f05430211d735642",
+  "final_blind_metrics_sha256": "c9b29e8ce023755f94bdea3fd7c6710b19360e77aad7f36007439e620376c30d",
+  "final_blind_prediction_sha256": {
+    "base": "a2eaaac97e244f9d5450778bca2251fe7aeaa73dd819f8c9bb8a0722dfa690fd",
+    "lora_sft": "41e462413ecd9e12be76c0c9098eee029f45a67a38d8c2fdb790c74371ab3839",
+    "lora_dpo": "41e462413ecd9e12be76c0c9098eee029f45a67a38d8c2fdb790c74371ab3839",
+    "lora_dpo_grpo": "41e462413ecd9e12be76c0c9098eee029f45a67a38d8c2fdb790c74371ab3839",
+    "lora_dpo_grpo_nonzero": "41e462413ecd9e12be76c0c9098eee029f45a67a38d8c2fdb790c74371ab3839",
+    "lora_dpo_sft_aux": "41e462413ecd9e12be76c0c9098eee029f45a67a38d8c2fdb790c74371ab3839",
+    "lora_sft_grpo": "689dfd8682104ce669cd82346c015645f9cb915420caacc15db4de15f120bb5d"
+  }
+}

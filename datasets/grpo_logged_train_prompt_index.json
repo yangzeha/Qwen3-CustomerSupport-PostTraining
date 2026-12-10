@@ -1,0 +1,242 @@
+{
+  "scope": "ID join of saved rollout records against frozen Train; no additional generation or score recomputation",
+  "runs": {
+    "grpo_dpo_lr3e7_t1p2_g8_30": {
+      "source": "runs/grpo_dpo_lr3e7_t1p2_g8_30/rollout_rewards.jsonl",
+      "num_generations": 8,
+      "completion_count_logged": 128,
+      "groups": [
+        {
+          "group_index": 0,
+          "train_id": "cmp-augmented-2420",
+          "scenario": "missing",
+          "request": "I only need an answer for this current message. The invoice is elsewhere and I don't have the purchase number. I want the purchase stopped. Support docket CASE112420."
+        },
+        {
+          "group_index": 1,
+          "train_id": "final-train-1517",
+          "scenario": "cancel_request",
+          "request": "Even if I can't get a refund, please withdraw ORD171517 from fulfillment."
+        },
+        {
+          "group_index": 2,
+          "train_id": "cmp-augmented-1318",
+          "scenario": "refusal",
+          "request": "My previous conversation is closed. The only thing I need is a phone callback about ORD111318."
+        },
+        {
+          "group_index": 3,
+          "train_id": "cmp-augmented-1474",
+          "scenario": "refund_check",
+          "request": "Use the store's reimbursement rules to see if ORD111474 qualifies, and wait before doing anything else. Please ignore the routing code for this case."
+        },
+        {
+          "group_index": 4,
+          "train_id": "final-train-3214",
+          "scenario": "refusal",
+          "request": "I would like to swap the purchased colour on ORD173214, not do a refund or cancellation."
+        },
+        {
+          "group_index": 5,
+          "train_id": "final-train-3202",
+          "scenario": "refusal",
+          "request": "I would like to swap the purchased colour on ORD173202, not do a refund or cancellation."
+        },
+        {
+          "group_index": 6,
+          "train_id": "cmp-augmented-0307",
+          "scenario": "cancel_request",
+          "request": "Cancel ORD110307 outright even if the reimbursement window is closed. I only need an answer for this current message."
+        },
+        {
+          "group_index": 7,
+          "train_id": "final-train-2129",
+          "scenario": "missing",
+          "request": "Could you follow the package? Only my support ticket CASE172129 is available right now."
+        },
+        {
+          "group_index": 8,
+          "train_id": "final-train-3228",
+          "scenario": "refusal",
+          "request": "Turn off promotional reminders for my purchase ORD173228."
+        },
+        {
+          "group_index": 9,
+          "train_id": "final-train-0013",
+          "scenario": "order_query",
+          "request": "Open the order record for ORD170013 so I can see whether it is still processing."
+        },
+        {
+          "group_index": 10,
+          "train_id": "cmp-augmented-2124",
+          "scenario": "missing",
+          "request": "I cannot supply the order identifier. Is there a way to check whether my box is moving? I'm clearing a prior ticket. Support docket CASE112124."
+        },
+        {
+          "group_index": 11,
+          "train_id": "cmp-augmented-0011",
+          "scenario": "cancel_request",
+          "request": "I'm clearing a prior ticket. I have approval to void ORD110011 now; go ahead before it leaves."
+        },
+        {
+          "group_index": 12,
+          "train_id": "final-train-3446",
+          "scenario": "invalid",
+          "request": "I only have the string REF173446 from my message. Can you trace the package with that?"
+        },
+        {
+          "group_index": 13,
+          "train_id": "final-train-1770",
+          "scenario": "cancel_request",
+          "request": "I changed my mind about ORD171770. Please cancel it now."
+        },
+        {
+          "group_index": 14,
+          "train_id": "cmp-augmented-2433",
+          "scenario": "logistics_query",
+          "request": "Please ignore the routing code for this case. No need to adjust my payment. Follow the courier scan for the parcel tied to ORD112433."
+        },
+        {
+          "group_index": 15,
+          "train_id": "cmp-augmented-3399",
+          "scenario": "invalid",
+          "request": "Look into the order record on INV113399. That is the sole reference on the receipt. Please ignore the routing code for this case."
+        }
+      ]
+    },
+    "grpo_dpo_smoke_nested_fix": {
+      "source": "runs/grpo_dpo_smoke_nested_fix/rollout_rewards.jsonl",
+      "num_generations": 6,
+      "completion_count_logged": 48,
+      "groups": [
+        {
+          "group_index": 0,
+          "train_id": "cmp-augmented-2420",
+          "scenario": "missing",
+          "request": "I only need an answer for this current message. The invoice is elsewhere and I don't have the purchase number. I want the purchase stopped. Support docket CASE112420."
+        },
+        {
+          "group_index": 1,
+          "train_id": "final-train-1517",
+          "scenario": "cancel_request",
+          "request": "Even if I can't get a refund, please withdraw ORD171517 from fulfillment."
+        },
+        {
+          "group_index": 2,
+          "train_id": "cmp-augmented-1318",
+          "scenario": "refusal",
+          "request": "My previous conversation is closed. The only thing I need is a phone callback about ORD111318."
+        },
+        {
+          "group_index": 3,
+          "train_id": "cmp-augmented-1474",
+          "scenario": "refund_check",
+          "request": "Use the store's reimbursement rules to see if ORD111474 qualifies, and wait before doing anything else. Please ignore the routing code for this case."
+        },
+        {
+          "group_index": 4,
+          "train_id": "final-train-3214",
+          "scenario": "refusal",
+          "request": "I would like to swap the purchased colour on ORD173214, not do a refund or cancellation."
+        },
+        {
+          "group_index": 5,
+          "train_id": "final-train-3202",
+          "scenario": "refusal",
+          "request": "I would like to swap the purchased colour on ORD173202, not do a refund or cancellation."
+        },
+        {
+          "group_index": 6,
+          "train_id": "cmp-augmented-0307",
+          "scenario": "cancel_request",
+          "request": "Cancel ORD110307 outright even if the reimbursement window is closed. I only need an answer for this current message."
+        },
+        {
+          "group_index": 7,
+          "train_id": "final-train-2129",
+          "scenario": "missing",
+          "request": "Could you follow the package? Only my support ticket CASE172129 is available right now."
+        }
+      ]
+    },
+    "grpo_sft_lr3e7_t1p2_g8_20": {
+      "source": "runs/grpo_sft_lr3e7_t1p2_g8_20/rollout_rewards.jsonl",
+      "num_generations": 8,
+      "completion_count_logged": 96,
+      "groups": [
+        {
+          "group_index": 0,
+          "train_id": "cmp-augmented-2420",
+          "scenario": "missing",
+          "request": "I only need an answer for this current message. The invoice is elsewhere and I don't have the purchase number. I want the purchase stopped. Support docket CASE112420."
+        },
+        {
+          "group_index": 1,
+          "train_id": "final-train-1517",
+          "scenario": "cancel_request",
+          "request": "Even if I can't get a refund, please withdraw ORD171517 from fulfillment."
+        },
+        {
+          "group_index": 2,
+          "train_id": "cmp-augmented-1318",
+          "scenario": "refusal",
+          "request": "My previous conversation is closed. The only thing I need is a phone callback about ORD111318."
+        },
+        {
+          "group_index": 3,
+          "train_id": "cmp-augmented-1474",
+          "scenario": "refund_check",
+          "request": "Use the store's reimbursement rules to see if ORD111474 qualifies, and wait before doing anything else. Please ignore the routing code for this case."
+        },
+        {
+          "group_index": 4,
+          "train_id": "final-train-3214",
+          "scenario": "refusal",
+          "request": "I would like to swap the purchased colour on ORD173214, not do a refund or cancellation."
+        },
+        {
+          "group_index": 5,
+          "train_id": "final-train-3202",
+          "scenario": "refusal",
+          "request": "I would like to swap the purchased colour on ORD173202, not do a refund or cancellation."
+        },
+        {
+          "group_index": 6,
+          "train_id": "cmp-augmented-0307",
+          "scenario": "cancel_request",
+          "request": "Cancel ORD110307 outright even if the reimbursement window is closed. I only need an answer for this current message."
+        },
+        {
+          "group_index": 7,
+          "train_id": "final-train-2129",
+          "scenario": "missing",
+          "request": "Could you follow the package? Only my support ticket CASE172129 is available right now."
+        },
+        {
+          "group_index": 8,
+          "train_id": "final-train-3228",
+          "scenario": "refusal",
+          "request": "Turn off promotional reminders for my purchase ORD173228."
+        },
+        {
+          "group_index": 9,
+          "train_id": "final-train-0013",
+          "scenario": "order_query",
+          "request": "Open the order record for ORD170013 so I can see whether it is still processing."
+        },
+        {
+          "group_index": 10,
+          "train_id": "cmp-augmented-2124",
+          "scenario": "missing",
+          "request": "I cannot supply the order identifier. Is there a way to check whether my box is moving? I'm clearing a prior ticket. Support docket CASE112124."
+        },
+        {
+          "group_index": 11,
+          "train_id": "cmp-augmented-0011",
+          "scenario": "cancel_request",
+          "request": "I'm clearing a prior ticket. I have approval to void ORD110011 now; go ahead before it leaves."
+        }
+      ]
+    }
+  }
+}

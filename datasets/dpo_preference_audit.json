@@ -1,0 +1,39 @@
+{
+  "mined": 1600,
+  "rollout_errors": {
+    "ok": 1600
+  },
+  "sources": {
+    "verified_rule": 320
+  },
+  "errors": {
+    "wrong_tool": 182,
+    "wrong_arguments": 138
+  },
+  "scenario": {
+    "refusal": 42,
+    "cancel_request": 41,
+    "refund_check": 49,
+    "missing": 28,
+    "logistics_query": 47,
+    "ambiguous": 34,
+    "order_query": 44,
+    "invalid": 35
+  },
+  "verified_chosen": 320,
+  "verified_rejected": 320,
+  "split": "train",
+  "unique_requests": 320,
+  "chosen_tokens": {
+    "mean": 22.0875,
+    "min": 18,
+    "max": 27
+  },
+  "rejected_tokens": {
+    "mean": 22.0,
+    "min": 18,
+    "max": 27
+  },
+  "absolute_length_difference_mean": 1.26875,
+  "format_failures_used": 0
+}

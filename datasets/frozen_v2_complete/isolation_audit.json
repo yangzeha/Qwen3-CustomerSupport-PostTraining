@@ -1,0 +1,151 @@
+{
+  "pairs": [
+    {
+      "splits": [
+        "train",
+        "development"
+      ],
+      "exact_request_overlap": 0,
+      "normalized_request_overlap": 0,
+      "template_family_overlap": 0,
+      "template_text_overlap": 0,
+      "instance_id_overlap": 0,
+      "entity_overlap": 0,
+      "char_tfidf_3_5_ge_0.85_pairs": 0,
+      "comparisons": 5068800,
+      "max_cosine": 0.34784334897994995,
+      "closest": [
+        "idontneedacancellationonord175418onlycheckwhetherord171418qualifiesforarepayment",
+        "checkwhetherord490418qualifiesforarefundbutdonotissuefunds"
+      ]
+    },
+    {
+      "splits": [
+        "train",
+        "confirmation"
+      ],
+      "exact_request_overlap": 0,
+      "normalized_request_overlap": 0,
+      "template_family_overlap": 0,
+      "template_text_overlap": 0,
+      "instance_id_overlap": 0,
+      "entity_overlap": 0,
+      "char_tfidf_3_5_ge_0.85_pairs": 0,
+      "comparisons": 5068800,
+      "max_cosine": 0.3380465805530548,
+      "closest": [
+        "evenificantgetarefundpleasewithdraword171619fromfulfillment",
+        "removeord491619fromfulfillmentidonotwantthispurchasetocontinue"
+      ]
+    },
+    {
+      "splits": [
+        "train",
+        "final_blind"
+      ],
+      "exact_request_overlap": 0,
+      "normalized_request_overlap": 0,
+      "template_family_overlap": 0,
+      "template_text_overlap": 0,
+      "instance_id_overlap": 0,
+      "entity_overlap": 0,
+      "char_tfidf_3_5_ge_0.85_pairs": 0,
+      "comparisons": 5068800,
+      "max_cosine": 0.2911546230316162,
+      "closest": [
+        "mypreviousconversationisclosedforord111325ihaventchosenbetweenacarrierlookupandaneligibilitycheck",
+        "forord492325ihavenotchosenbetweenrefundreviewandcancellationclarify"
+      ]
+    },
+    {
+      "splits": [
+        "development",
+        "confirmation"
+      ],
+      "exact_request_overlap": 0,
+      "normalized_request_overlap": 0,
+      "template_family_overlap": 0,
+      "template_text_overlap": 0,
+      "instance_id_overlap": 0,
+      "entity_overlap": 0,
+      "char_tfidf_3_5_ge_0.85_pairs": 0,
+      "comparisons": 495616,
+      "max_cosine": 0.47701969742774963,
+      "closest": [
+        "cancelmypurchasebutitsidentifyingnumberisunavailablesupportdocketcase490604noorderidisincluded",
+        "pleasestopmyorderbuticannotlocateitsidentifyingnumbersupportdocketcase491604noorderidisincluded"
+      ]
+    },
+    {
+      "splits": [
+        "development",
+        "final_blind"
+      ],
+      "exact_request_overlap": 0,
+      "normalized_request_overlap": 0,
+      "template_family_overlap": 0,
+      "template_text_overlap": 0,
+      "instance_id_overlap": 0,
+      "entity_overlap": 0,
+      "char_tfidf_3_5_ge_0.85_pairs": 0,
+      "comparisons": 495616,
+      "max_cosine": 0.439155638217926,
+      "closest": [
+        "cancelmypurchasebutitsidentifyingnumberisunavailablesupportdocketcase490380noorderidisincluded",
+        "cancelmypurchaseitsnumberismissingfrommynotessupportdocketcase492380noorderidisincluded"
+      ]
+    },
+    {
+      "splits": [
+        "confirmation",
+        "final_blind"
+      ],
+      "exact_request_overlap": 0,
+      "normalized_request_overlap": 0,
+      "template_family_overlap": 0,
+      "template_text_overlap": 0,
+      "instance_id_overlap": 0,
+      "entity_overlap": 0,
+      "char_tfidf_3_5_ge_0.85_pairs": 0,
+      "comparisons": 495616,
+      "max_cosine": 0.45515239238739014,
+      "closest": [
+        "iconsenttostoppingord491763cancelitifbusinessrulespermit",
+        "ihavedecidedtorevokeord492763cancelitifbusinessrulesallow"
+      ]
+    }
+  ],
+  "flagged_pairs": [],
+  "label_conflicts": [],
+  "similarity_method": "word-blind character TF-IDF 3-5 grams; cosine >=0.85 flagged; lexical proxy, not semantic model",
+  "within_split": {
+    "train": {
+      "rows": 7200,
+      "unique_exact": 7200,
+      "unique_normalized": 7200,
+      "families": 80,
+      "gold_successes": 7200
+    },
+    "development": {
+      "rows": 800,
+      "unique_exact": 704,
+      "unique_normalized": 704,
+      "families": 32,
+      "gold_successes": 800
+    },
+    "confirmation": {
+      "rows": 800,
+      "unique_exact": 704,
+      "unique_normalized": 704,
+      "families": 32,
+      "gold_successes": 800
+    },
+    "final_blind": {
+      "rows": 800,
+      "unique_exact": 704,
+      "unique_normalized": 704,
+      "families": 32,
+      "gold_successes": 800
+    }
+  }
+}

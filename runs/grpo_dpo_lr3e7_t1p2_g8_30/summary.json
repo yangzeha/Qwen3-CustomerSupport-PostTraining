@@ -1,0 +1,519 @@
+{
+  "source_checkpoint": "/path/to/Qwen3-CustomerSupport-PostTraining/adapters/lora_dpo_best",
+  "steps": 30,
+  "seed": 42,
+  "generation_batch_size": 32,
+  "num_generations": 8,
+  "temperature": 1.2,
+  "beta": 0.02,
+  "lr": 3e-07,
+  "train_seconds": 248.42957490799017,
+  "peak_allocated_mib": 12089.91015625,
+  "peak_reserved_mib": 14064.0,
+  "validation": [
+    {
+      "step": 0,
+      "count": 800,
+      "generation_s": 55.00310169311706,
+      "task_success_rate": 0.98125,
+      "intent_correct_rate": 0.99875,
+      "tool_correct_rate": 0.99875,
+      "argument_exact_rate": 0.9825,
+      "argument_f1_rate": 0.9825,
+      "json_valid_rate": 1.0,
+      "json_object_rate": 1.0,
+      "schema_valid_rate": 0.99875,
+      "hallucination_rate": 0.00125,
+      "false_refusal_rate": 0.0,
+      "invalid_tool_call_rate": 0.00125,
+      "refusal_n": 100,
+      "refusal_correct": 100,
+      "refusal_accuracy": 1.0,
+      "clarification_n": 300,
+      "clarification_correct": 286,
+      "clarification_accuracy": 0.9533333333333334,
+      "hallucination_json_object_n": 800,
+      "hallucination_count": 1,
+      "failure_counts": {
+        "wrong_arguments": 14,
+        "unknown_intent": 1
+      },
+      "completion_token_loss": null,
+      "counts": {
+        "task_success": {
+          "numerator": 785,
+          "denominator": 800,
+          "rate": 0.98125
+        },
+        "json_valid": {
+          "numerator": 800,
+          "denominator": 800,
+          "rate": 1.0
+        },
+        "intent_correct": {
+          "numerator": 799,
+          "denominator": 800,
+          "rate": 0.99875
+        },
+        "tool_correct": {
+          "numerator": 799,
+          "denominator": 800,
+          "rate": 0.99875
+        },
+        "argument_exact": {
+          "numerator": 786,
+          "denominator": 800,
+          "rate": 0.9825
+        },
+        "argument_f1": {
+          "numerator": 786.0,
+          "denominator": 800,
+          "rate": 0.9825
+        },
+        "hallucination": {
+          "numerator": 1,
+          "denominator": 800,
+          "rate": 0.00125
+        },
+        "refusal": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "clarification": {
+          "numerator": 286,
+          "denominator": 300,
+          "rate": 0.9533333333333334
+        }
+      }
+    },
+    {
+      "step": 10,
+      "count": 800,
+      "generation_s": 55.03119109896943,
+      "task_success_rate": 0.9775,
+      "intent_correct_rate": 0.995,
+      "tool_correct_rate": 0.995,
+      "argument_exact_rate": 0.9825,
+      "argument_f1_rate": 0.9825,
+      "json_valid_rate": 1.0,
+      "json_object_rate": 1.0,
+      "schema_valid_rate": 0.995,
+      "hallucination_rate": 0.005,
+      "false_refusal_rate": 0.0,
+      "invalid_tool_call_rate": 0.005,
+      "refusal_n": 100,
+      "refusal_correct": 100,
+      "refusal_accuracy": 1.0,
+      "clarification_n": 300,
+      "clarification_correct": 286,
+      "clarification_accuracy": 0.9533333333333334,
+      "hallucination_json_object_n": 800,
+      "hallucination_count": 4,
+      "failure_counts": {
+        "wrong_arguments": 14,
+        "unknown_intent": 4
+      },
+      "completion_token_loss": null,
+      "counts": {
+        "task_success": {
+          "numerator": 782,
+          "denominator": 800,
+          "rate": 0.9775
+        },
+        "json_valid": {
+          "numerator": 800,
+          "denominator": 800,
+          "rate": 1.0
+        },
+        "intent_correct": {
+          "numerator": 796,
+          "denominator": 800,
+          "rate": 0.995
+        },
+        "tool_correct": {
+          "numerator": 796,
+          "denominator": 800,
+          "rate": 0.995
+        },
+        "argument_exact": {
+          "numerator": 786,
+          "denominator": 800,
+          "rate": 0.9825
+        },
+        "argument_f1": {
+          "numerator": 786.0,
+          "denominator": 800,
+          "rate": 0.9825
+        },
+        "hallucination": {
+          "numerator": 4,
+          "denominator": 800,
+          "rate": 0.005
+        },
+        "refusal": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "clarification": {
+          "numerator": 286,
+          "denominator": 300,
+          "rate": 0.9533333333333334
+        }
+      }
+    },
+    {
+      "step": 20,
+      "count": 800,
+      "generation_s": 54.8940060029272,
+      "task_success_rate": 0.9625,
+      "intent_correct_rate": 0.98375,
+      "tool_correct_rate": 0.98375,
+      "argument_exact_rate": 0.9775,
+      "argument_f1_rate": 0.9775,
+      "json_valid_rate": 1.0,
+      "json_object_rate": 1.0,
+      "schema_valid_rate": 0.985,
+      "hallucination_rate": 0.015,
+      "false_refusal_rate": 0.0,
+      "invalid_tool_call_rate": 0.015,
+      "refusal_n": 100,
+      "refusal_correct": 100,
+      "refusal_accuracy": 1.0,
+      "clarification_n": 300,
+      "clarification_correct": 282,
+      "clarification_accuracy": 0.94,
+      "hallucination_json_object_n": 800,
+      "hallucination_count": 12,
+      "failure_counts": {
+        "wrong_arguments": 17,
+        "unknown_intent": 12,
+        "wrong_tool": 1
+      },
+      "completion_token_loss": null,
+      "counts": {
+        "task_success": {
+          "numerator": 770,
+          "denominator": 800,
+          "rate": 0.9625
+        },
+        "json_valid": {
+          "numerator": 800,
+          "denominator": 800,
+          "rate": 1.0
+        },
+        "intent_correct": {
+          "numerator": 787,
+          "denominator": 800,
+          "rate": 0.98375
+        },
+        "tool_correct": {
+          "numerator": 787,
+          "denominator": 800,
+          "rate": 0.98375
+        },
+        "argument_exact": {
+          "numerator": 782,
+          "denominator": 800,
+          "rate": 0.9775
+        },
+        "argument_f1": {
+          "numerator": 782.0,
+          "denominator": 800,
+          "rate": 0.9775
+        },
+        "hallucination": {
+          "numerator": 12,
+          "denominator": 800,
+          "rate": 0.015
+        },
+        "refusal": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "clarification": {
+          "numerator": 282,
+          "denominator": 300,
+          "rate": 0.94
+        }
+      }
+    },
+    {
+      "step": 30,
+      "count": 800,
+      "generation_s": 54.83746998058632,
+      "task_success_rate": 0.975,
+      "intent_correct_rate": 0.995,
+      "tool_correct_rate": 0.995,
+      "argument_exact_rate": 0.98,
+      "argument_f1_rate": 0.98,
+      "json_valid_rate": 1.0,
+      "json_object_rate": 1.0,
+      "schema_valid_rate": 0.995,
+      "hallucination_rate": 0.005,
+      "false_refusal_rate": 0.0,
+      "invalid_tool_call_rate": 0.005,
+      "refusal_n": 100,
+      "refusal_correct": 100,
+      "refusal_accuracy": 1.0,
+      "clarification_n": 300,
+      "clarification_correct": 284,
+      "clarification_accuracy": 0.9466666666666667,
+      "hallucination_json_object_n": 800,
+      "hallucination_count": 4,
+      "failure_counts": {
+        "wrong_arguments": 16,
+        "unknown_intent": 4
+      },
+      "completion_token_loss": null,
+      "counts": {
+        "task_success": {
+          "numerator": 780,
+          "denominator": 800,
+          "rate": 0.975
+        },
+        "json_valid": {
+          "numerator": 800,
+          "denominator": 800,
+          "rate": 1.0
+        },
+        "intent_correct": {
+          "numerator": 796,
+          "denominator": 800,
+          "rate": 0.995
+        },
+        "tool_correct": {
+          "numerator": 796,
+          "denominator": 800,
+          "rate": 0.995
+        },
+        "argument_exact": {
+          "numerator": 784,
+          "denominator": 800,
+          "rate": 0.98
+        },
+        "argument_f1": {
+          "numerator": 784.0,
+          "denominator": 800,
+          "rate": 0.98
+        },
+        "hallucination": {
+          "numerator": 4,
+          "denominator": 800,
+          "rate": 0.005
+        },
+        "refusal": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "clarification": {
+          "numerator": 284,
+          "denominator": 300,
+          "rate": 0.9466666666666667
+        }
+      }
+    }
+  ],
+  "reward_groups": {
+    "completion_count": 128,
+    "group_size": 8,
+    "groups": 16,
+    "zero_variance_groups": 11,
+    "zero_variance_fraction": 0.6875
+  },
+  "selected_step": 0,
+  "new_peft_target_modules": [
+    "model.layers.0.self_attn.q_proj.base",
+    "model.layers.0.self_attn.k_proj.base",
+    "model.layers.0.self_attn.v_proj.base",
+    "model.layers.0.self_attn.o_proj.base",
+    "model.layers.1.self_attn.q_proj.base",
+    "model.layers.1.self_attn.k_proj.base",
+    "model.layers.1.self_attn.v_proj.base",
+    "model.layers.1.self_attn.o_proj.base",
+    "model.layers.2.self_attn.q_proj.base",
+    "model.layers.2.self_attn.k_proj.base",
+    "model.layers.2.self_attn.v_proj.base",
+    "model.layers.2.self_attn.o_proj.base",
+    "model.layers.3.self_attn.q_proj.base",
+    "model.layers.3.self_attn.k_proj.base",
+    "model.layers.3.self_attn.v_proj.base",
+    "model.layers.3.self_attn.o_proj.base",
+    "model.layers.4.self_attn.q_proj.base",
+    "model.layers.4.self_attn.k_proj.base",
+    "model.layers.4.self_attn.v_proj.base",
+    "model.layers.4.self_attn.o_proj.base",
+    "model.layers.5.self_attn.q_proj.base",
+    "model.layers.5.self_attn.k_proj.base",
+    "model.layers.5.self_attn.v_proj.base",
+    "model.layers.5.self_attn.o_proj.base",
+    "model.layers.6.self_attn.q_proj.base",
+    "model.layers.6.self_attn.k_proj.base",
+    "model.layers.6.self_attn.v_proj.base",
+    "model.layers.6.self_attn.o_proj.base",
+    "model.layers.7.self_attn.q_proj.base",
+    "model.layers.7.self_attn.k_proj.base",
+    "model.layers.7.self_attn.v_proj.base",
+    "model.layers.7.self_attn.o_proj.base",
+    "model.layers.8.self_attn.q_proj.base",
+    "model.layers.8.self_attn.k_proj.base",
+    "model.layers.8.self_attn.v_proj.base",
+    "model.layers.8.self_attn.o_proj.base",
+    "model.layers.9.self_attn.q_proj.base",
+    "model.layers.9.self_attn.k_proj.base",
+    "model.layers.9.self_attn.v_proj.base",
+    "model.layers.9.self_attn.o_proj.base",
+    "model.layers.10.self_attn.q_proj.base",
+    "model.layers.10.self_attn.k_proj.base",
+    "model.layers.10.self_attn.v_proj.base",
+    "model.layers.10.self_attn.o_proj.base",
+    "model.layers.11.self_attn.q_proj.base",
+    "model.layers.11.self_attn.k_proj.base",
+    "model.layers.11.self_attn.v_proj.base",
+    "model.layers.11.self_attn.o_proj.base",
+    "model.layers.12.self_attn.q_proj.base",
+    "model.layers.12.self_attn.k_proj.base",
+    "model.layers.12.self_attn.v_proj.base",
+    "model.layers.12.self_attn.o_proj.base",
+    "model.layers.13.self_attn.q_proj.base",
+    "model.layers.13.self_attn.k_proj.base",
+    "model.layers.13.self_attn.v_proj.base",
+    "model.layers.13.self_attn.o_proj.base",
+    "model.layers.14.self_attn.q_proj.base",
+    "model.layers.14.self_attn.k_proj.base",
+    "model.layers.14.self_attn.v_proj.base",
+    "model.layers.14.self_attn.o_proj.base",
+    "model.layers.15.self_attn.q_proj.base",
+    "model.layers.15.self_attn.k_proj.base",
+    "model.layers.15.self_attn.v_proj.base",
+    "model.layers.15.self_attn.o_proj.base",
+    "model.layers.16.self_attn.q_proj.base",
+    "model.layers.16.self_attn.k_proj.base",
+    "model.layers.16.self_attn.v_proj.base",
+    "model.layers.16.self_attn.o_proj.base",
+    "model.layers.17.self_attn.q_proj.base",
+    "model.layers.17.self_attn.k_proj.base",
+    "model.layers.17.self_attn.v_proj.base",
+    "model.layers.17.self_attn.o_proj.base",
+    "model.layers.18.self_attn.q_proj.base",
+    "model.layers.18.self_attn.k_proj.base",
+    "model.layers.18.self_attn.v_proj.base",
+    "model.layers.18.self_attn.o_proj.base",
+    "model.layers.19.self_attn.q_proj.base",
+    "model.layers.19.self_attn.k_proj.base",
+    "model.layers.19.self_attn.v_proj.base",
+    "model.layers.19.self_attn.o_proj.base",
+    "model.layers.20.self_attn.q_proj.base",
+    "model.layers.20.self_attn.k_proj.base",
+    "model.layers.20.self_attn.v_proj.base",
+    "model.layers.20.self_attn.o_proj.base",
+    "model.layers.21.self_attn.q_proj.base",
+    "model.layers.21.self_attn.k_proj.base",
+    "model.layers.21.self_attn.v_proj.base",
+    "model.layers.21.self_attn.o_proj.base",
+    "model.layers.22.self_attn.q_proj.base",
+    "model.layers.22.self_attn.k_proj.base",
+    "model.layers.22.self_attn.v_proj.base",
+    "model.layers.22.self_attn.o_proj.base",
+    "model.layers.23.self_attn.q_proj.base",
+    "model.layers.23.self_attn.k_proj.base",
+    "model.layers.23.self_attn.v_proj.base",
+    "model.layers.23.self_attn.o_proj.base",
+    "model.layers.24.self_attn.q_proj.base",
+    "model.layers.24.self_attn.k_proj.base",
+    "model.layers.24.self_attn.v_proj.base",
+    "model.layers.24.self_attn.o_proj.base",
+    "model.layers.25.self_attn.q_proj.base",
+    "model.layers.25.self_attn.k_proj.base",
+    "model.layers.25.self_attn.v_proj.base",
+    "model.layers.25.self_attn.o_proj.base",
+    "model.layers.26.self_attn.q_proj.base",
+    "model.layers.26.self_attn.k_proj.base",
+    "model.layers.26.self_attn.v_proj.base",
+    "model.layers.26.self_attn.o_proj.base",
+    "model.layers.27.self_attn.q_proj.base",
+    "model.layers.27.self_attn.k_proj.base",
+    "model.layers.27.self_attn.v_proj.base",
+    "model.layers.27.self_attn.o_proj.base"
+  ],
+  "reference_recipe": "load base -> load source custom DPO LoRA -> attach new PEFT LoRA to inner .base linears; disable only new adapter for reference",
+  "selected_validation": {
+    "step": 0,
+    "count": 800,
+    "generation_s": 55.00310169311706,
+    "task_success_rate": 0.98125,
+    "intent_correct_rate": 0.99875,
+    "tool_correct_rate": 0.99875,
+    "argument_exact_rate": 0.9825,
+    "argument_f1_rate": 0.9825,
+    "json_valid_rate": 1.0,
+    "json_object_rate": 1.0,
+    "schema_valid_rate": 0.99875,
+    "hallucination_rate": 0.00125,
+    "false_refusal_rate": 0.0,
+    "invalid_tool_call_rate": 0.00125,
+    "refusal_n": 100,
+    "refusal_correct": 100,
+    "refusal_accuracy": 1.0,
+    "clarification_n": 300,
+    "clarification_correct": 286,
+    "clarification_accuracy": 0.9533333333333334,
+    "hallucination_json_object_n": 800,
+    "hallucination_count": 1,
+    "failure_counts": {
+      "wrong_arguments": 14,
+      "unknown_intent": 1
+    },
+    "completion_token_loss": null,
+    "counts": {
+      "task_success": {
+        "numerator": 785,
+        "denominator": 800,
+        "rate": 0.98125
+      },
+      "json_valid": {
+        "numerator": 800,
+        "denominator": 800,
+        "rate": 1.0
+      },
+      "intent_correct": {
+        "numerator": 799,
+        "denominator": 800,
+        "rate": 0.99875
+      },
+      "tool_correct": {
+        "numerator": 799,
+        "denominator": 800,
+        "rate": 0.99875
+      },
+      "argument_exact": {
+        "numerator": 786,
+        "denominator": 800,
+        "rate": 0.9825
+      },
+      "argument_f1": {
+        "numerator": 786.0,
+        "denominator": 800,
+        "rate": 0.9825
+      },
+      "hallucination": {
+        "numerator": 1,
+        "denominator": 800,
+        "rate": 0.00125
+      },
+      "refusal": {
+        "numerator": 100,
+        "denominator": 100,
+        "rate": 1.0
+      },
+      "clarification": {
+        "numerator": 286,
+        "denominator": 300,
+        "rate": 0.9533333333333334
+      }
+    }
+  }
+}

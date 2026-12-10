@@ -1,0 +1,16 @@
+{
+  "version": "unchanged frozen scorer",
+  "seed": 42,
+  "task_success": "exact intent/tool/typed arguments plus consistent deterministic simulator observation and answer",
+  "splits": {
+    "train": "7,200 historical Train rows only",
+    "development": "new 800-row split used for selection",
+    "confirmation": "new 800-row split, read only after development selection",
+    "final_blind": "new 800-row split, evaluate once after lock"
+  },
+  "decoding": {
+    "greedy": true,
+    "max_new_tokens": 128
+  },
+  "approximate_duplicate_threshold": "character TF-IDF 3-5 cosine >= 0.85 flagged"
+}

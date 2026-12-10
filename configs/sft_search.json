@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "training_split": "train.jsonl",
+  "selection_split": "development.jsonl",
+  "rows": 7200,
+  "epochs_per_search_run": 1,
+  "batch_size": 16,
+  "eval_batch_size": 32,
+  "max_source_tokens": 2048,
+  "max_target_tokens": 128,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "precision": "FP32 parameters with BF16 CUDA autocast",
+  "runs": [
+    {"name":"qkvo_r32_lr1e4","scope":"attention","target_modules":["q_proj","k_proj","v_proj","o_proj"],"rank":32,"alpha":64,"learning_rate":0.0001},
+    {"name":"qkvo_r64_lr1e4","scope":"attention","target_modules":["q_proj","k_proj","v_proj","o_proj"],"rank":64,"alpha":128,"learning_rate":0.0001},
+    {"name":"qkvo_r128_lr1e4","scope":"attention","target_modules":["q_proj","k_proj","v_proj","o_proj"],"rank":128,"alpha":256,"learning_rate":0.0001},
+    {"name":"qkvo_r64_lr5e5","scope":"attention","target_modules":["q_proj","k_proj","v_proj","o_proj"],"rank":64,"alpha":128,"learning_rate":0.00005},
+    {"name":"attention_ffn_r64_lr1e4","scope":"attention_ffn","target_modules":["q_proj","k_proj","v_proj","o_proj","gate_proj","up_proj","down_proj"],"rank":64,"alpha":128,"learning_rate":0.0001}
+  ],
+  "selection": "Development task success, then tool accuracy, exact argument match, JSON validity, then lower completion token loss. Confirmation and Final Blind are never used to select LoRA."
+}

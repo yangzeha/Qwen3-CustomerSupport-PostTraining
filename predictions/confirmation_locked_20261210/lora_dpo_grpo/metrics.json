@@ -1,0 +1,74 @@
+{
+  "count": 800,
+  "generation_s": 56.729214224615134,
+  "task_success_rate": 0.95625,
+  "intent_correct_rate": 0.95625,
+  "tool_correct_rate": 0.95625,
+  "argument_exact_rate": 0.95625,
+  "argument_f1_rate": 0.95625,
+  "json_valid_rate": 1.0,
+  "json_object_rate": 1.0,
+  "schema_valid_rate": 1.0,
+  "hallucination_rate": 0.0,
+  "false_refusal_rate": 0.0125,
+  "invalid_tool_call_rate": 0.0,
+  "refusal_n": 100,
+  "refusal_correct": 100,
+  "refusal_accuracy": 1.0,
+  "clarification_n": 300,
+  "clarification_correct": 275,
+  "clarification_accuracy": 0.9166666666666666,
+  "hallucination_json_object_n": 800,
+  "hallucination_count": 0,
+  "failure_counts": {
+    "wrong_tool": 35
+  },
+  "completion_token_loss": null,
+  "counts": {
+    "task_success": {
+      "numerator": 765,
+      "denominator": 800,
+      "rate": 0.95625
+    },
+    "json_valid": {
+      "numerator": 800,
+      "denominator": 800,
+      "rate": 1.0
+    },
+    "intent_correct": {
+      "numerator": 765,
+      "denominator": 800,
+      "rate": 0.95625
+    },
+    "tool_correct": {
+      "numerator": 765,
+      "denominator": 800,
+      "rate": 0.95625
+    },
+    "argument_exact": {
+      "numerator": 765,
+      "denominator": 800,
+      "rate": 0.95625
+    },
+    "argument_f1": {
+      "numerator": 765.0,
+      "denominator": 800,
+      "rate": 0.95625
+    },
+    "hallucination": {
+      "numerator": 0,
+      "denominator": 800,
+      "rate": 0.0
+    },
+    "refusal": {
+      "numerator": 100,
+      "denominator": 100,
+      "rate": 1.0
+    },
+    "clarification": {
+      "numerator": 275,
+      "denominator": 300,
+      "rate": 0.9166666666666666
+    }
+  }
+}

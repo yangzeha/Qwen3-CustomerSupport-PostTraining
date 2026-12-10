@@ -1,0 +1,14 @@
+# Exact versions observed on the project H200 environment. This is not a transitive lock.
+# Python 3.10.21; CUDA 12.8. Provision the matching platform build of torch separately.
+torch==2.7.1+cu128
+transformers==4.52.4
+peft==0.15.2
+trl==0.19.1
+accelerate==1.4.0
+datasets==3.6.0
+tokenizers==0.21.2
+pyarrow==19.0.1
+safetensors==0.8.0
+# Required by the audit/report code; historical installed versions were not captured here.
+numpy
+scikit-learn

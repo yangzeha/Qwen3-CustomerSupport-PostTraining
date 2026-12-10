@@ -1,0 +1,21 @@
+{
+  "seed": 20261207,
+  "counts": {
+    "train": 2000,
+    "validation": 300,
+    "test": 400,
+    "challenge": 200
+  },
+  "unique_inputs": 2900,
+  "unique_order_ids": 2610,
+  "template_family_overlap": 0,
+  "label_conflicts": 0,
+  "sha256": {
+    "train.jsonl": "c62e9549bb77684925975ee3f3035d03f624dafb8012cdd49b06b8104672c8a9",
+    "validation.jsonl": "a53ff93baec320df1942c4eb75ce1bbfdf3c8db18bd01c21b4667784a568e105",
+    "test.jsonl": "9565d4d75adcdba16ddad49fc9935c32a369fcadc3823faea0a3af47bb2df0db",
+    "challenge.jsonl": "dd93b0eab96a99e460b4a3dc504a1091cb149ea302e9112ad95d1dbba66c952a",
+    "orders.json": "300a75bfb975ea2c16c8581dc18318d0c76b4107f5d35e61110fbc3bf6b87929"
+  },
+  "note": "simulated data; test and challenge frozen before model training"
+}
